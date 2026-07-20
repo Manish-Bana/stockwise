@@ -1,0 +1,14 @@
+{
+  "name": "stockwise-inventory-tracker",
+  "version": "1.0.0",
+  "description": "A smart inventory tracker with secure accounts and inventory insights.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
